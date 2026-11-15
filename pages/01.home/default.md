@@ -5,7 +5,7 @@ body_classes: 'title-center title-h1h2'
 <section class="hero-section">
 	<section class="container hero-container">
 		<div class="hero-text">Допомагаємо дихати вільно без алергії</div>
-		<div class="hero-button"><a href="#">Записатися на консультацію</a></div>
+		<div class="hero-button"><a href="#contacts">Записатися на консультацію</a></div>
 	</section>
 </section>
 <main>
@@ -34,13 +34,16 @@ body_classes: 'title-center title-h1h2'
 	<section class="medics">
 		<section class="container">
 			<h1>Наші лікарі</h1>
-			<section class="medics_list">
-				<div>
+			<section class="medics_list medic_main">
+				<div class="medic_main_img">
 					<img src="../../GravCMS/user/themes/mytheme/img/IMG_0627.jpg">
-					<p class="medics_list_name">Дитятковська Євгенія Михайлівна</p>
-					<p class="medics_list_spec">Керівник алергологічного центру</p>
-					<p>Українська лікарка-алергологиня, докторка медичних наук, професорка, Заслужена лікарка України</p>
 				</div>
+				<div>
+					<p>"На базі нашого центру є амбулаторний прийом і стаціонар для дітей і дорослих. Цілодобово чергують лікарі-алергологи, а раніше - терапевти і педіатри. Якщо в якійсь лікарні щось сталося, наші спеціалісти виїздять туди і консультують. Крім амбулаторної, ургентної і стаціонарної допомоги, центр включає наявність лабораторії. Це лабораторія молекулярної алергології. Медична академія підписала договір з венським медичним університетом про співробітництво в рамках молекулярної алергології. Нам подарували апарат, який робить найсучашніше дослідження у світі. А саме - виявляє 272 алергени, і ці алергени вже розбиті на молекули."</p>
+					<p><i> - Дитятковська Євгенія Михайлівна, керівник алергологічного центру, українська лікарка-алергологиня, докторка медичних наук, професорка, Заслужена лікарка України</i></p>
+				</div>
+			</section>
+			<section class="medics_list">
 				<div>
 					<img src="../../GravCMS/user/themes/mytheme/img/DSC_2082.jpeg">
 					<p class="medics_list_name">Родкіна Ізабелла Анатоліївна</p>
@@ -53,14 +56,14 @@ body_classes: 'title-center title-h1h2'
 					<p class="medics_list_spec">лікар-алерголог вищої категорії</p>
 					<p>Лікар алергологічного центру</p>
 				</div>
-			</section>
-			<section class="medics_list">
 				<div>
 					<img src="../../GravCMS/user/themes/mytheme/img/DSC_2032.jpg">
 					<p class="medics_list_name">Бендецька Юлія Валентинівна</p>
 					<p class="medics_list_spec">лікар-алерголог вищої категорії</p>
 					<p>Лікар алергологічного центру</p>
 				</div>
+			</section>
+			<section class="medics_list">
 				<div>
 					<img src="../../GravCMS/user/themes/mytheme/img/DSC_2022.jpg">
 					<p class="medics_list_name">Орлов Станіслав Сергійович</p>
@@ -97,7 +100,7 @@ body_classes: 'title-center title-h1h2'
 					<p>Короткий опис послуги. Що саме роблять і для чого. Які покази і протипоказання.</p>
 				</div>
 			</section>
-			<a href="#" class="services_details">Детальніше про послуги</a>
+			<a href="../../GravCMS/services" class="services_details">Детальніше про послуги</a>
 		</section>
 	</section>
 </main>

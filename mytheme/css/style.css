@@ -64,7 +64,7 @@ body{
 	min-height: 100vh;
 	box-sizing: border-box;
 	background: tan;
-	background-image: url('../img/unnamed.jpg');
+	background-image: url('../img/unnamed.jpeg');
 	background-size: cover;
 }
 .hero-container{
@@ -115,7 +115,7 @@ body{
 	text-align: center;
 	margin-bottom: 35px;
 }
-.description-text-main h1 span, .medics h1{
+.description-text-main h1 span, .medics h1, .contacts h1{
 	text-decoration: underline;
 	text-decoration-color: #00abeb;
 	text-underline-offset: 6px;
@@ -373,6 +373,21 @@ body{
 .services_page h1{
 	margin-bottom: 30px;
 }
+.medic_main{
+	background-color: #e0ffff;
+	padding: 15px 10px;
+	border-radius: 10px;
+	width: calc(100% - 20px);
+}
+.medic_main div{
+	text-align: left;
+	flex-basis: fit-content;
+}
+.medic_main img{
+	border-radius: 0;
+	width: 100%;
+	max-width: 450px;
+}
 @media screen and (max-width: 650px){
 	.header-container{
 		flex-direction: column;
@@ -427,6 +442,9 @@ body{
 	}
 	.medics_page_record div{
 		text-align: center;
+	}
+	.medic_main{
+		align-items: center;
 	}
 }
 @media screen and (max-width: 950px) and (min-width: 650px){
